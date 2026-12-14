@@ -88,3 +88,24 @@ La ejecución funcional permitió comprobar que el modelo K-Means puede procesar
 La configuración de seis grupos obtuvo el mayor coeficiente Silhouette entre las alternativas evaluadas.
 
 Finalmente, se debe tener en cuenta que los resultados corresponden a un ejercicio académico realizado con datos sintéticos. Por lo tanto, permiten demostrar el funcionamiento del aprendizaje no supervisado, pero no representan conclusiones sobre el comportamiento real del transporte público de Cartagena.
+
+## 8. Prueba del análisis exploratorio
+
+Se ejecutó el archivo `AnalisisExploratorio.py` para comprobar el funcionamiento del análisis exploratorio de datos.
+
+Durante la ejecución se verificaron las estadísticas descriptivas del dataset y se generaron cuatro visualizaciones:
+
+- `AnalisisDemandaEstaciones.png`: promedio de pasajeros por estación.
+- `AnalisisDemandaPeriodos.png`: promedio de pasajeros por periodo del día.
+- `DistribucionOcupacion.png`: distribución de los porcentajes de ocupación.
+- `DemandaEstacionPeriodo.png`: comportamiento de pasajeros por estación y periodo.
+
+La ejecución finalizó correctamente y los gráficos se almacenaron en la carpeta `resultados/`.
+
+Esta prueba permitió complementar el análisis del modelo K-Means mediante una exploración previa de las características del dataset.
+
+## 9. Resultado de la integración
+
+Después de incorporar los aportes de los integrantes del equipo, se comprobó el funcionamiento del análisis exploratorio y la generación de sus visualizaciones.
+
+Los módulos complementarios permiten documentar las variables del dataset y examinar sus características antes del proceso de agrupamiento.
