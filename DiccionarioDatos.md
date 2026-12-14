@@ -2,6 +2,7 @@
 
 ## Descripción general
 
+
 El dataset `DatasetTransporte.csv` contiene 168 observaciones sintéticas. Cada registro representa una estación de la red ficticia de AiTransporte durante un día y un periodo específico. Se consideran ocho estaciones, siete días de la semana y tres periodos diarios (mañana, tarde y noche).
 
 Los datos se generaron con fines académicos. Los pasajeros estimados y la ocupación no son mediciones reales de Cartagena ni de TransCaribe.
